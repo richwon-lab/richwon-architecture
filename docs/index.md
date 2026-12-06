@@ -15,8 +15,8 @@
 
 - **현재 단계** — 첫 도입 범위를 확정했고 요구사항과 인수 기준을 구체화하고 있다. 업무 흐름, 대표 시나리오와 예외, 공통 요구사항과 도안 품질 후보를 정리했다. 구현과 인수 시험은 시작 전이다.
 - **문서 검토** — 현재 업무 흐름과 남은 정식 문서의 1차 대조를 마쳤다. 현장 확인 사항은 [대표 업무와 예외의 추가 확인 목록](business/scenarios.md#5-최소-추가-확인-목록)에 정리했다.
-- **확정한 첫 도입 범위** — 기존 도안을 활용한 도안 자동화부터 Type Edit에서 편집할 DXF 출력까지. [RV-05 결정 기록](reviews/initial-review.md#rv-05--첫-도입-범위-확정)
-- **현재 요구 검토** — RV-12의 [도안 자동화 요구와 인수 기준](requirements/design-automation.md)을 승인했다. 배치 수치·계산 방법과 규칙 작성·충돌 처리는 [과거 설계 근거](design/layout-evidence.md)를 참고해 상세 설계에서 정한다. 첫 도입 요구사항 확정 단계에서는 사용성(RV-06)과 업무 설정(RV-07) 검토가 남아 있다.
+- **확정한 첫 도입 범위** — 2D 명판 도안 틀 작성·편집부터 Type Edit·CAD·Illustrator와 호환되는 DXF 출력까지. [RV-05 결정 기록](reviews/initial-review.md#rv-05--첫-도입-범위-확정) · [RV-07 범위 결정](reviews/initial-review.md#rv-07--명판-도안-틀-작성과-편집)
+- **현재 요구 검토** — RV-12의 도안 자동화, RV-06의 첫 도입 사용성, RV-07의 [업무 설정 및 편집 요구사항](requirements/configuration.md)을 승인했다. 다음은 요구사항 확정 단계의 종료 근거를 확인한다. DXF 지원 객체 목록은 실제 도안 확인 후 정하며, 배치 수치·계산 방법과 패턴 충돌·적용 우선순위는 상세 설계에서 정한다.
 - **이미 확정한 사항** — 공통 설계·관리 저장소와 구현 저장소는 분리한다. [RV-02 결정 기록](reviews/initial-review.md#rv-02--설계관리와-구현-저장소-분리)
 
 ## 프로젝트 마일스톤
@@ -52,8 +52,8 @@
 
 | 문서 | 확인할 내용 | ID | 상태 | 내용 책임 |
 | --- | --- | --- | --- | --- |
-| [사용성 요구사항](requirements/usability.md) | 처음 맡는 직원의 업무 수행과 사용성 평가 | SRS-USABILITY | 검토 중 | 제품 책임자 |
-| [업무 설정 및 편집 요구사항](requirements/configuration.md) | 직원이 변경하는 업무 정보·고객별 규칙과 적용 방식 | SRS-CONFIG | 검토 중 | 제품 책임자 |
+| [사용성 요구사항](requirements/usability.md) | 처음 맡는 직원의 업무 수행과 사용성 평가 | SRS-USABILITY | 승인 | 제품 책임자 |
+| [업무 설정 및 편집 요구사항](requirements/configuration.md) | 직원이 변경하는 업무 정보·고객별 규칙과 적용 방식 | SRS-CONFIG | 승인 | 제품 책임자 |
 | [명판 도안 자동화 요구사항](requirements/design-automation.md) | 원문·수량·형상 보존, Type Edit 출력과 과거 시험 근거 | SRS-DRAFTING | 승인 | 제품 책임자 |
 | [업무 연속성 및 인계 요구사항](requirements/continuity.md) | 장애 중 업무 지속과 다음 담당자에게 자료를 넘기는 조건 | SRS-CONTINUITY | 검토 중 | 제품 책임자 |
 
