@@ -45,7 +45,7 @@ R-edit은 리치원컴퍼니의 명판 도안과 제작 업무를 지원하는 �
 
 Type Edit 후편집과 VND 작성, 종이 발주서에 파일명·수량을 적는 일, 도안 서명과 생산 인계·대기열 등록은 현행 방식으로 진행합니다. CNC 판재 재배치와 NC 생성은 이번 개발 범위에서 제외합니다.
 
-[대표 업무와 예외](business/scenarios.md)를 기준으로 [도안 자동화 요구 후보](requirements/design-automation.md)의 원문·수량·형상 보존, Type Edit 호환성, 수동 보정 부담을 구체화합니다.
+[대표 업무와 예외](business/scenarios.md)를 기준으로 [도안 자동화 요구사항](requirements/design-automation.md)의 원문·수량·형상 보존, Type Edit 호환성, 수동 보정 부담을 구체화합니다.
 
 ## 5. 저장소 구성
 
